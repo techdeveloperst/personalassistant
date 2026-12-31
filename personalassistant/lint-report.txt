@@ -1,0 +1,391 @@
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmNotificationManager.kt:437: Error: Missing permissions required by Vibrator.vibrate: android.permission.VIBRATE [MissingPermission]
+                    vibrator.vibrate(
+                    ^
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmNotificationManager.kt:447: Error: Missing permissions required by Vibrator.vibrate: android.permission.VIBRATE [MissingPermission]
+                    vibrator.vibrate(
+                    ^
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\voice\AudioRecorder.kt:115: Error: Missing permissions required by AudioRecord.AudioRecord: android.permission.RECORD_AUDIO [MissingPermission]
+            val recorder = AudioRecord(
+                           ^
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\device\BluetoothManager.kt:113: Error: Missing permissions required by BluetoothAdapter.getName: android.permission.BLUETOOTH_CONNECT [MissingPermission]
+            bluetoothAdapter?.name
+            ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\device\BluetoothManager.kt:135: Error: Missing permissions required by BluetoothAdapter.getAddress: android.permission.BLUETOOTH_CONNECT and android.permission.LOCAL_MAC_ADDRESS [MissingPermission]
+            bluetoothAdapter?.address
+            ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\device\BluetoothManager.kt:158: Error: Missing permissions required by BluetoothAdapter.getBondedDevices: android.permission.BLUETOOTH_CONNECT [MissingPermission]
+            val devices = bluetoothAdapter?.bondedDevices
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\device\BluetoothManager.kt:165: Error: Missing permissions required by BluetoothDevice.getBondState: android.permission.BLUETOOTH_CONNECT [MissingPermission]
+                    "bondState" to getBondState(device.bondState),
+                                                ~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\device\BluetoothManager.kt:166: Error: Missing permissions required by BluetoothDevice.getType: android.permission.BLUETOOTH_CONNECT [MissingPermission]
+                    "type" to getDeviceType(device.type),
+                                            ~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\device\BluetoothManager.kt:180: Error: Call requires permission which may be rejected by user: code should explicitly check to see if permission is available (with checkPermission) or explicitly handle a potential SecurityException [MissingPermission]
+            device.name ?: "Unknown device"
+            ~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\device\BluetoothManager.kt:180: Error: Missing permissions required by BluetoothDevice.getName: android.permission.BLUETOOTH_CONNECT [MissingPermission]
+            device.name ?: "Unknown device"
+            ~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\bridge\NotificationChannel.kt:282: Error: Call requires permission which may be rejected by user: code should explicitly check to see if permission is available (with checkPermission) or explicitly handle a potential SecurityException [MissingPermission]
+        NotificationManagerCompat
+        ^
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\bridge\NotificationChannel.kt:282: Error: Missing permissions required by NotificationManagerCompat.notify: android.permission.POST_NOTIFICATIONS [MissingPermission]
+        NotificationManagerCompat
+        ^
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmScheduler.kt:139: Warning: Setting Exact alarms with setExactAndAllowWhileIdle requires the SCHEDULE_EXACT_ALARM permission or power exemption from user; it is intended for applications where the user knowingly schedules actions to happen at a precise time such as alarms, clocks, calendars, etc. Check out the javadoc on this permission to make sure your use case is valid. [MissingPermission]
+                manager.setExactAndAllowWhileIdle(
+                ^
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmScheduler.kt:147: Warning: Setting Exact alarms with setExact requires the SCHEDULE_EXACT_ALARM permission or power exemption from user; it is intended for applications where the user knowingly schedules actions to happen at a precise time such as alarms, clocks, calendars, etc. Check out the javadoc on this permission to make sure your use case is valid. [MissingPermission]
+                manager.setExact(
+                ^
+
+   Explanation for issues of type "MissingPermission":
+   This check scans through your code and libraries and looks at the APIs
+   being used, and checks this against the set of permissions required to
+   access those APIs. If the code using those APIs is called at runtime, then
+   the program will crash.
+
+   Furthermore, for permissions that are revocable (with targetSdkVersion 23),
+   client code must also be prepared to handle the calls throwing an exception
+   if the user rejects the request for permission at runtime.
+
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\apps\AppCapabilityManager.kt:158: Warning: Consider using apply() instead; commit writes its data to persistent storage immediately, whereas apply will handle it in the background [ApplySharedPref]
+                .commit()
+                 ~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\apps\AppCapabilityManager.kt:374: Warning: Consider using apply() instead; commit writes its data to persistent storage immediately, whereas apply will handle it in the background [ApplySharedPref]
+                    .commit()
+                     ~~~~~~~~
+
+   Explanation for issues of type "ApplySharedPref":
+   Consider using apply() instead of commit on shared preferences. Whereas
+   commit blocks and writes its data to persistent storage immediately, apply
+   will handle it in the background.
+
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\device\DeviceManager.kt:60: Warning: Field requires API level 25 (current min is 24): android.provider.Settings.Global#DEVICE_NAME [InlinedApi]
+                Settings.Global.DEVICE_NAME
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\voice\VoiceForegroundService.kt:192: Warning: Field requires API level 30 (current min is 29): android.content.pm.ServiceInfo#FOREGROUND_SERVICE_TYPE_MICROPHONE [InlinedApi]
+                    ServiceInfo.FOREGROUND_SERVICE_TYPE_MICROPHONE
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "InlinedApi":
+   This check scans through all the Android API field references in the
+   application and flags certain constants, such as static final integers and
+   Strings, which were introduced in later versions. These will actually be
+   copied into the class files rather than being referenced, which means that
+   the value is available even when running on older devices. In some cases
+   that's fine, and in other cases it can result in a runtime crash or
+   incorrect behavior. It depends on the context, so consider the code
+   carefully and decide whether it's safe and can be suppressed or whether the
+   code needs to be guarded.
+
+   If you really want to use this API and don't need to support older devices
+   just set the minSdkVersion in your build.gradle or AndroidManifest.xml
+   files.
+
+   If your code is deliberately accessing newer APIs, and you have ensured
+   (e.g. with conditional execution) that this code will only ever be called
+   on a supported platform, then you can annotate your class or method with
+   the @TargetApi annotation specifying the local minimum SDK to apply, such
+   as @TargetApi(11), such that this check considers 11 rather than your
+   manifest file's minimum SDK as the required API level.
+
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\communication\IncomingCallManager.kt:159: Error: Call requires API level 31 (current min is 24): android.telephony.TelephonyCallback() [NewApi]
+            object : TelephonyCallback(),
+                     ~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\communication\IncomingCallManager.kt:159: Error: Class requires API level 31 (current min is 24): android.telephony.TelephonyCallback [NewApi]
+            object : TelephonyCallback(),
+                     ~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\communication\IncomingCallManager.kt:160: Error: Class requires API level 31 (current min is 24): android.telephony.TelephonyCallback.CallStateListener [NewApi]
+                TelephonyCallback.CallStateListener {
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\communication\IncomingCallManager.kt:167: Error: Call requires API level 31 (current min is 24): android.telephony.TelephonyManager#registerTelephonyCallback [NewApi]
+        manager.registerTelephonyCallback(
+                ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\communication\IncomingCallManager.kt:168: Error: Call requires API level 28 (current min is 24): android.content.Context#getMainExecutor [NewApi]
+            appContext.mainExecutor,
+                       ~~~~~~~~~~~~
+
+   Explanation for issues of type "NewApi":
+   This check scans through all the Android API calls in the application and
+   warns about any calls that are not available on all versions targeted by
+   this application (according to its minimum SDK attribute in the manifest).
+
+   If you really want to use this API and don't need to support older devices
+   just set the minSdkVersion in your build.gradle or AndroidManifest.xml
+   files.
+
+   If your code is deliberately accessing newer APIs, and you have ensured
+   (e.g. with conditional execution) that this code will only ever be called
+   on a supported platform, then you can annotate your class or method with
+   the @TargetApi annotation specifying the local minimum SDK to apply, such
+   as @TargetApi(11), such that this check considers 11 rather than your
+   manifest file's minimum SDK as the required API level.
+
+   If you are deliberately setting android: attributes in style definitions,
+   make sure you place this in a values-vNN folder in order to avoid running
+   into runtime conflicts on certain devices where manufacturers have added
+   custom attributes whose ids conflict with the new ones on later platforms.
+
+   Similarly, you can use tools:targetApi="11" in an XML file to indicate that
+   the element will only be inflated in an adequate context.
+
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmNotificationManager.kt:161: Error: When targeting Android 13 or higher, posting a permission requires holding the POST_NOTIFICATIONS permission [NotificationPermission]
+            notificationManager.notify(
+            ^
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmReceiver.kt:140: Error: When targeting Android 13 or higher, posting a permission requires holding the POST_NOTIFICATIONS permission [NotificationPermission]
+            manager.notify(requestCode, notification)
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\notes\NotesNotificationManager.kt:259: Error: When targeting Android 13 or higher, posting a permission requires holding the POST_NOTIFICATIONS permission [NotificationPermission]
+            notificationManager.notify(
+            ^
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\bridge\NotificationChannel.kt:282: Error: When targeting Android 13 or higher, posting a permission requires holding the POST_NOTIFICATIONS permission [NotificationPermission]
+        NotificationManagerCompat
+        ^
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\voice\VoiceForegroundService.kt:331: Error: When targeting Android 13 or higher, posting a permission requires holding the POST_NOTIFICATIONS permission [NotificationPermission]
+            notificationManager?.notify(
+            ^
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\voice\VoiceServiceNotification.kt:340: Error: When targeting Android 13 or higher, posting a permission requires holding the POST_NOTIFICATIONS permission [NotificationPermission]
+            notificationManager.notify(
+            ^
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\voice\VoiceServiceNotification.kt:466: Error: When targeting Android 13 or higher, posting a permission requires holding the POST_NOTIFICATIONS permission [NotificationPermission]
+            notificationManager.notify(
+            ^
+
+   Explanation for issues of type "NotificationPermission":
+   When targeting Android 13 and higher, posting permissions requires holding
+   the runtime permission android.permission.POST_NOTIFICATIONS.
+
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\local.properties:1: Error: Windows file separators (\) and drive letter separators (':') must be escaped (\\) in property files; use C\:\\AndroidSDK [PropertyEscape]
+sdk.dir=C:\\AndroidSDK
+         ~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\local.properties:2: Error: Windows file separators (\) and drive letter separators (':') must be escaped (\\) in property files; use C\:\\development\\flutter [PropertyEscape]
+flutter.sdk=C:\\development\\flutter
+             ~
+
+   Explanation for issues of type "PropertyEscape":
+   All backslashes and colons in .property files must be escaped with a
+   backslash (). This means that when writing a Windows path, you must escape
+   the file separators, so the path MyFiles should be written as
+   key=\\My\\Files.
+
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\apps\InstalledAppsManager.kt:153: Warning: As of Android 11, this method no longer returns information about all apps; see https://g.co/dev/packagevisibility for details [QueryPermissionsNeeded]
+            packageManager.getInstalledApplications(
+                           ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\apps\InstalledAppsManager.kt:160: Warning: As of Android 11, this method no longer returns information about all apps; see https://g.co/dev/packagevisibility for details [QueryPermissionsNeeded]
+            packageManager.getInstalledApplications(0)
+                           ~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "QueryPermissionsNeeded":
+   Apps that target Android 11 cannot query or interact with other installed
+   apps by default. If you need to query or interact with other installed
+   apps, you may need to add a <queries> declaration in your manifest.
+
+   As a corollary, the methods PackageManager#getInstalledPackages and
+   PackageManager#getInstalledApplications will no longer return information
+   about all installed apps. To query specific apps or types of apps, you can
+   use methods like PackageManager#getPackageInfo or
+   PackageManager#queryIntentActivities.
+
+   https://g.co/dev/packagevisibility
+
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\device\BluetoothManager.kt:135: Warning: Using getAddress to get device identifiers is not recommended [HardwareIds]
+            bluetoothAdapter?.address
+            ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "HardwareIds":
+   Using these device identifiers is not recommended other than for high value
+   fraud prevention and advanced telephony use-cases. For advertising
+   use-cases, use AdvertisingIdClient$Info#getId and for analytics, use
+   InstanceId#getId.
+
+   https://developer.android.com/training/articles/user-data-ids.html
+
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmNotificationManager.kt:266: Warning: Unnecessary; SDK_INT is always >= 24 [ObsoleteSdkInt]
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmReceiver.kt:102: Warning: Unnecessary; SDK_INT is always >= 24 [ObsoleteSdkInt]
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmScheduler.kt:137: Warning: Unnecessary; SDK_INT is always >= 24 [ObsoleteSdkInt]
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmScheduler.kt:218: Warning: Unnecessary; SDK_INT is always >= 24 [ObsoleteSdkInt]
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmScheduler.kt:226: Warning: Unnecessary; Build.VERSION.SDK_INT >= Build.VERSION_CODES.KITKAT is never true here [ObsoleteSdkInt]
+            } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.KITKAT) {
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmScheduler.kt:293: Warning: Unnecessary; SDK_INT is always >= 24 [ObsoleteSdkInt]
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmScheduler.kt:327: Warning: Unnecessary; SDK_INT is always >= 24 [ObsoleteSdkInt]
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmScheduler.kt:375: Warning: Unnecessary; SDK_INT is always >= 24 [ObsoleteSdkInt]
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\permissions\BackgroundPermissionManager.kt:103: Warning: Unnecessary; SDK_INT is always >= 24 [ObsoleteSdkInt]
+        return if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\permissions\BackgroundPermissionManager.kt:202: Warning: Unnecessary; SDK_INT is never < 24 [ObsoleteSdkInt]
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) {
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\permissions\BackgroundPermissionManager.kt:228: Warning: Unnecessary; SDK_INT is never < 24 [ObsoleteSdkInt]
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) {
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\permissions\BackgroundPermissionManager.kt:237: Warning: Unnecessary; SDK_INT is never < 24 [ObsoleteSdkInt]
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) {
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\permissions\BackgroundPermissionManager.kt:264: Warning: Unnecessary; SDK_INT is always >= 24 [ObsoleteSdkInt]
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\device\DeviceManager.kt:80: Warning: Unnecessary; SDK_INT is always >= 24 [ObsoleteSdkInt]
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\device\DndManager.kt:29: Warning: Unnecessary; SDK_INT is always >= 24 [ObsoleteSdkInt]
+        return Build.VERSION.SDK_INT >= Build.VERSION_CODES.M &&
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\device\DndManager.kt:219: Warning: Unnecessary; SDK_INT is never < 24 [ObsoleteSdkInt]
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) {
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\voice\VoiceForegroundService.kt:375: Warning: Unnecessary; SDK_INT is always >= 24 [ObsoleteSdkInt]
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\res\drawable-v21: Warning: This folder configuration (v21) is unnecessary; minSdkVersion is 24. Merge all the resources in this folder into drawable. [ObsoleteSdkInt]
+
+   Explanation for issues of type "ObsoleteSdkInt":
+   This check flags version checks that are not necessary, because the
+   minSdkVersion (or surrounding known API level) is already at least as high
+   as the version checked for.
+
+   Similarly, it also looks for resources in -vNN folders, such as values-v14
+   where the version qualifier is less than or equal to the minSdkVersion,
+   where the contents should be merged into the best folder.
+
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmScheduler.kt:80: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+                data = Uri.parse("package:${appContext.packageName}")
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmScheduler.kt:80: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+                data = Uri.parse("package:${appContext.packageName}")
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmScheduler.kt:281: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+            data = Uri.parse(
+                   ^
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmScheduler.kt:281: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+            data = Uri.parse(
+                   ^
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmScheduler.kt:322: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+                data = Uri.parse("kutty://alarm/$alarmId")
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmScheduler.kt:322: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+                data = Uri.parse("kutty://alarm/$alarmId")
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmScheduler.kt:370: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+                data = Uri.parse("kutty://alarm/$alarmId")
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\alarms\AlarmScheduler.kt:370: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+                data = Uri.parse("kutty://alarm/$alarmId")
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\apps\AppCapabilityManager.kt:156: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+            preferences.edit()
+            ~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\apps\AppCapabilityManager.kt:372: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+                preferences.edit()
+                ~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\apps\AppCommandExecutor.kt:644: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+            val uri = Uri.parse(rawValue)
+                      ~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\permissions\BackgroundPermissionManager.kt:121: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+                data = Uri.parse("package:$packageName")
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\permissions\BackgroundPermissionManager.kt:121: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+                data = Uri.parse("package:$packageName")
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\permissions\BackgroundPermissionManager.kt:153: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+            data = Uri.parse("package:$packageName")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\permissions\BackgroundPermissionManager.kt:153: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+            data = Uri.parse("package:$packageName")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\permissions\BackgroundPermissionManager.kt:244: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+            data = Uri.parse("package:$packageName")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\permissions\BackgroundPermissionManager.kt:244: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+            data = Uri.parse("package:$packageName")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\permissions\BackgroundPermissionManager.kt:321: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+            data = Uri.parse("package:$packageName")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\permissions\BackgroundPermissionManager.kt:321: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+            data = Uri.parse("package:$packageName")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\bridge\DeviceChannel.kt:393: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+                data = android.net.Uri.parse(
+                       ^
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\bridge\DeviceChannel.kt:393: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+                data = android.net.Uri.parse(
+                       ^
+C:\Users\kishore ST\AndroidStudioProjects\personalassistant\android\app\src\main\kotlin\com\example\personalassistant\kutty\device\DeviceManager.kt:399: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+            Uri.parse("package:${context.packageName}")
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UseKtx":
+   The Android KTX libraries decorates the Android platform SDK as well as
+   various libraries with more convenient extension functions available from
+   Kotlin, allowing you to use default parameters, named parameters, and
+   more.
+
+   Available options:
+
+   **remove-defaults** (default is true):
+   Whether to skip arguments that match the defaults provided by the extension.
+
+   Extensions often provide default values for some of the parameters. For example:
+   ```kotlin
+   fun Path.readLines(charset: Charset = Charsets.UTF_8): List<String> { return Files.readAllLines(this, charset) }
+   ```
+   This lint check will by default automatically omit parameters that match the default, so if your code was calling
+
+   ```kotlin
+   Files.readAllLines(file, Charset.UTF_8)
+   ```
+   lint would replace this with
+   ```kotlin
+   file.readLines()
+   ```
+   rather than
+
+   ```kotlin
+   file.readLines(Charset.UTF_8
+   ```
+   You can turn this behavior off using this option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UseKtx">
+           <option name="remove-defaults" value="true" />
+       </issue>
+   </lint>
+   ```
+
+   **require-present** (default is true):
+   Whether to only offer extensions already available.
+
+   This option lets you only have lint suggest extension replacements if those extensions are already available on the class path (in other words, you're already depending on the library containing the extension method.)
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UseKtx">
+           <option name="require-present" value="true" />
+       </issue>
+   </lint>
+   ```
+
+26 errors, 49 warnings
